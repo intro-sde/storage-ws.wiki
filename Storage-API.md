@@ -80,5 +80,39 @@ Success Response:
 Code: `200 `
 Content: 
 ```json
-[{"itemId":"1","type":"activity","name":"Original Gram Curt - Gara per solo atleti competitivi Età di almeno 18 anni al 28/05/2017","city":"Centro città","topic":"Running","from":"2018-05-18T23:00:00Z","to":"2018-05-19T22:59:59Z","rating":"null","address":"null"},{"itemId":"10","type":"activity","name":"Camp Fee","city":"Lignano Sabbiadoro","topic":"Soccer","from":"2018-07-22T00:00:00Z","to":"2018-07-28T23:59:00Z","rating":"null","address":"null"}]
+[ 
+ {
+    "itemId": "115",
+    "type": "activity",
+    "name": "Normodotati - Iscrizione individuale € 15",
+    "city": "Toscana",
+    "topic": "Cycling",
+    "from": "2019-07-06T22:00:00Z",
+    "to": "2019-07-07T21:59:59Z",
+    "rating": "null",
+    "address": "null"
+  },
+  {
+    "itemId": "173",
+    "type": "restaurant",
+    "name": "Cioccolati Italiani",
+    "city": "Milano",
+    "topic": "Ice Cream,Cafe",
+    "from": "null",
+    "to": "null",
+    "rating": "4.8",
+    "address": "Via San Raffaele,4,Duomo,Milano 20121"
+  },
+  {
+    "itemId": "174",
+    "type": "restaurant",
+    "name": "Cumino Bistrot",
+    "city": "Milano",
+    "topic": "Italian",
+    "from": "null",
+    "to": "null",
+    "rating": "4.4",
+    "address": "Via Cicco Simonetta,17,Ticinese,Milano 20123"
+  }
+]
 ```
