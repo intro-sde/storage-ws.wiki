@@ -222,3 +222,10 @@ Content:
     "address": "Via Cicco Simonetta,17,Ticinese,Milano 20123"
   }
 ```
+---
+  `DELETE` `[itemId]` Deletes item with given id.
+
+Success Response:
+
+Code: `204 `
+Content: 
