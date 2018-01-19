@@ -283,12 +283,13 @@ Content:
 
 Success Response:
 
-Code: `204 `
+Code: `204`
 Content: 
+
 ---
  `DELETE` `[userId, itemId, timestamp]`  Deletes rating with given user and item and timestamp.
 
 Success Response:
 
-Code: `204 `
+Code: `204`
 Content: 
