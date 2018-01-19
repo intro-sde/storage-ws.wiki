@@ -62,3 +62,10 @@ Content:
              "birthyear" : "1975"
             }
 ```
+---
+  `DELETE` `[userId]` Deletes user with given id.
+
+Success Response:
+
+Code: `204 `
+Content: 
