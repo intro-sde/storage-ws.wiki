@@ -117,7 +117,7 @@ Content:
 ]
 ```
 ---
-  `GET /activities`  Lists all activities.
+  `GET /activities` `[count(optional)]`  Lists all activities.
 
 Success Response:
 
@@ -150,7 +150,7 @@ Content:
 ]
 ```
 ---
-  `GET /restaurants`  Lists all restaurants.
+  `GET /restaurants` `[count(optional)]` Lists all restaurants.
 
 Success Response:
 
@@ -183,7 +183,7 @@ Content:
 ]
 ```
 ---
-  `POST /activitiy` `[topic, city, name, from, to]`  Creates new activity item. (The columns that are not relevant will be null.
+  `POST /activity` `[topic, city, name, from, to]`  Creates new activity item. (The columns that are not relevant will be null.
 
 Success Response:
 
