@@ -69,3 +69,16 @@ Success Response:
 
 Code: `204 `
 Content: 
+
+## /items
+https://sde-storage-ws.herokuapp.com/rdb/items:
+
+  `GET /all`  Lists all items
+
+Success Response:
+
+Code: `200 `
+Content: 
+```json
+[{"itemId":"1","type":"activity","name":"Original Gram Curt - Gara per solo atleti competitivi Età di almeno 18 anni al 28/05/2017","city":"Centro città","topic":"Running","from":"2018-05-18T23:00:00Z","to":"2018-05-19T22:59:59Z","rating":"null","address":"null"},{"itemId":"10","type":"activity","name":"Camp Fee","city":"Lignano Sabbiadoro","topic":"Soccer","from":"2018-07-22T00:00:00Z","to":"2018-07-28T23:59:00Z","rating":"null","address":"null"}]
+```
