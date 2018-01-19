@@ -48,3 +48,17 @@ Success Response:
 
 Code: `200 `
 Content: 1
+
+---
+ `POST` `[firstname, lastname, email, birthyear]` Creates new user, where id is assigned automatically.
+Code: `200 `
+Content: 
+```json
+           {
+             "userId" : "35",
+             "firstname" : "Bela",
+             "lastname" : "Pal",
+             "email" : "bela@gmail.com",
+             "birthyear" : "1975"
+            }
+```
