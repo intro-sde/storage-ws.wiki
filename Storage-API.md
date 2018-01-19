@@ -202,3 +202,23 @@ Content:
     "address": "null"
   }
 ```
+---
+  `POST /restaurant` `[topic, city, name, address, rating]`  Creates new restaurant item. (The columns that are not relevant will be null.
+
+Success Response:
+
+Code: `200 `
+Content: 
+```json
+ {
+    "itemId": "174",
+    "type": "restaurant",
+    "name": "Cumino Bistrot",
+    "city": "Milano",
+    "topic": "Italian",
+    "from": "null",
+    "to": "null",
+    "rating": "4.4",
+    "address": "Via Cicco Simonetta,17,Ticinese,Milano 20123"
+  }
+```
