@@ -1,4 +1,4 @@
-## https://sde-storage-ws.herokuapp.com/rdb/items:
+## https://sde-storage-ws.herokuapp.com/rdb/items
 
   `GET /all`  Lists all items.
 
