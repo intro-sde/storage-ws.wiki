@@ -1,1 +1,1 @@
-Welcome to the storage-ws wiki!
+The wiki page contains the API documentation of the project.
