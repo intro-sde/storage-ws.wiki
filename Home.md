@@ -9,4 +9,4 @@ The wiki page contains the API documentation of the project:
 [/preferences](https://github.com/intro-sde/storage-ws/wiki/Preferences)
 
 
-All parameters are strings and all response bodies return void or JSON structures or strings.
+All parameters are strings and all response bodies return either void or JSON structures or strings.
