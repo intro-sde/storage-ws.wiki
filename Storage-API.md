@@ -182,3 +182,23 @@ Content:
   }
 ]
 ```
+---
+  `POST /activitiy` `[topic, city, name, from, to]`  Creates new activity item. (The columns that are not relevant will be null.
+
+Success Response:
+
+Code: `200 `
+Content: 
+```json
+ {
+    "itemId": "116",
+    "type": "activity",
+    "name": "Triathlon-Distanza: media/mezza - Gara Individuale",
+    "city": "Lago Maggiore",
+    "topic": "Triathlon",
+    "from": "2018-07-21T22:00:00Z",
+    "to": "2018-07-22T21:59:59Z",
+    "rating": "null",
+    "address": "null"
+  }
+```
