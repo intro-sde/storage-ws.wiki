@@ -1,3 +1,5 @@
+All parameters are strings and all response bodies return void or JSON structures or strings.
+
 https://sde-storage-ws.herokuapp.com/rdb/users:
 
   `GET /all`  Lists all user in database.
@@ -38,3 +40,10 @@ Content:
          }
         ]
 ```
+
+  `GET` `[firstname, lastname, email, birthyear]` Gives back the userId of the given User.
+
+Success Response:
+
+Code: `200 `
+Content: 1
