@@ -233,7 +233,7 @@ Content:
 ## /ratings
 https://sde-storage-ws.herokuapp.com/rdb/ratings:
 
-  `GET /by_item`  Lists all ratings of the given user.
+  `GET /by_user` `[userId]` Lists all ratings of the given user.
 
 Success Response:
 
@@ -255,3 +255,27 @@ Content:
   }
 ]
 ```
+---
+  `GET /by_item` `[itemId]` Lists all ratings of the given id.
+
+Success Response:
+
+Code: `200 `
+Content: 
+```json
+[
+  {
+    "userId": "3",
+    "itemId": "10",
+    "rating": 0.8,
+    "timestamp": 1516314026425
+  },
+  {
+    "userId": "3",
+    "itemId": "10",
+    "rating": 0.7,
+    "timestamp": 1516365018701
+  }
+]
+```
+---
